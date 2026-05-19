@@ -16,79 +16,30 @@
       justify-content: center;
       padding: 24px;
     }
-    .card {
-      max-width: 400px;
-      width: 100%;
-      text-align: center;
-    }
-    .title {
-      font-size: 22px;
-      font-weight: 900;
-      color: #FFFFFF;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-    .subtitle {
-      font-size: 14px;
-      color: #888888;
-      margin-bottom: 32px;
-      line-height: 1.5;
-    }
-    .logo {
-      font-size: 13px;
-      color: #555555;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      margin-bottom: 24px;
-    }
+    .card { max-width: 400px; width: 100%; text-align: center; }
+    .logo { font-size: 13px; color: #555555; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 24px; }
+    .title { font-size: 22px; font-weight: 900; color: #FFFFFF; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px; }
+    .subtitle { font-size: 14px; color: #888888; margin-bottom: 32px; line-height: 1.5; }
     input {
-      width: 100%;
-      background: #1A1A1A;
-      border: 1px solid #2A2A2A;
-      border-radius: 6px;
-      color: #FFFFFF;
-      font-size: 15px;
-      padding: 14px 16px;
-      margin-bottom: 12px;
-      outline: none;
-      transition: border-color 0.15s;
+      width: 100%; background: #1A1A1A; border: 1px solid #2A2A2A;
+      border-radius: 6px; color: #FFFFFF; font-size: 15px;
+      padding: 14px 16px; margin-bottom: 12px; outline: none; transition: border-color 0.15s;
     }
     input:focus { border-color: #CC3333; }
     button {
-      width: 100%;
-      background: #CC3333;
-      color: #FFFFFF;
-      border: none;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 16px;
-      cursor: pointer;
-      margin-top: 4px;
-      transition: opacity 0.15s;
+      width: 100%; background: #CC3333; color: #FFFFFF; border: none;
+      border-radius: 6px; font-size: 14px; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 16px; cursor: pointer; margin-top: 4px; transition: opacity 0.15s;
     }
     button:disabled { opacity: 0.5; cursor: not-allowed; }
-    .message {
-      margin-top: 16px;
-      font-size: 14px;
-      line-height: 1.5;
-      padding: 12px 16px;
-      border-radius: 6px;
-    }
+    .message { margin-top: 16px; font-size: 14px; line-height: 1.5; padding: 12px 16px; border-radius: 6px; }
     .message.error { background: #2A0D0D; color: #FF6666; }
     .message.success { background: #0D1F0D; color: #66CC66; }
     .spinner {
-      display: inline-block;
-      width: 18px;
-      height: 18px;
-      border: 2px solid rgba(255,255,255,0.3);
-      border-top-color: #FFFFFF;
-      border-radius: 50%;
-      animation: spin 0.7s linear infinite;
-      vertical-align: middle;
+      display: inline-block; width: 18px; height: 18px;
+      border: 2px solid rgba(255,255,255,0.3); border-top-color: #FFFFFF;
+      border-radius: 50%; animation: spin 0.7s linear infinite; vertical-align: middle;
     }
     @keyframes spin { to { transform: rotate(360deg); } }
   </style>
@@ -96,13 +47,20 @@
 <body>
   <div class="card">
     <div class="logo">GreyPile</div>
-    <h1 class="title" id="page-title">New Password</h1>
-    <p class="subtitle" id="page-subtitle">Choose a strong password for your account.</p>
+    <h1 class="title" id="page-title">Reset Password</h1>
+    <p class="subtitle" id="page-subtitle">Enter your email address and we'll send you a reset link.</p>
 
-    <div id="form-section">
+    <!-- Step 1: email input -->
+    <div id="email-section">
+      <input type="email" id="email" placeholder="Email address" autocomplete="email" />
+      <button id="email-btn" onclick="handleSendReset()">Send Reset Link</button>
+    </div>
+
+    <!-- Step 2: new password form (shown after clicking reset link) -->
+    <div id="password-section" style="display:none;">
       <input type="password" id="password" placeholder="New password" autocomplete="new-password" />
       <input type="password" id="confirm" placeholder="Confirm new password" autocomplete="new-password" />
-      <button id="submit-btn" onclick="handleSubmit()">Set Password</button>
+      <button id="password-btn" onclick="handleSetPassword()">Set Password</button>
     </div>
 
     <div id="message" class="message" style="display:none;"></div>
@@ -125,45 +83,78 @@
       el.style.display = 'block';
     }
 
-    function setLoading(loading) {
-      const btn = document.getElementById('submit-btn');
+    function setLoading(btnId, loading, label) {
+      const btn = document.getElementById(btnId);
       btn.disabled = loading;
-      btn.innerHTML = loading ? '<span class="spinner"></span>' : 'Set Password';
-    }
-
-    function showExpired() {
-      document.getElementById('page-title').textContent = 'Link Expired';
-      document.getElementById('page-subtitle').textContent =
-        'This reset link is invalid or has already been used. Please request a new one from the app.';
-      document.getElementById('form-section').style.display = 'none';
+      btn.innerHTML = loading ? '<span class="spinner"></span>' : label;
     }
 
     async function init() {
-      // Implicit flow: Supabase puts tokens in the URL hash
-      // e.g. #access_token=xxx&refresh_token=yyy&type=recovery
+      // Case 1: implicit flow — tokens arrive in URL hash
       const hash = new URLSearchParams(window.location.hash.replace(/^#/, ''));
       const accessToken = hash.get('access_token');
       const refreshToken = hash.get('refresh_token') || '';
-      const type = hash.get('type');
+      const hashType = hash.get('type');
 
-      if (!accessToken || type !== 'recovery') {
-        showExpired();
+      if (accessToken && hashType === 'recovery') {
+        const { error } = await client.auth.setSession({ access_token: accessToken, refresh_token: refreshToken });
+        if (!error) {
+          showPasswordForm();
+          return;
+        }
+      }
+
+      // Case 2: PKCE flow — code arrives as query param
+      const params = new URLSearchParams(window.location.search);
+      const code = params.get('code');
+
+      if (code) {
+        // Try to exchange; may fail if verifier is missing (app-initiated PKCE).
+        // In that case, ask user to request a new link from this page directly.
+        const { error } = await client.auth.exchangeCodeForSession(code);
+        if (!error) {
+          showPasswordForm();
+          return;
+        }
+        // Verifier missing — guide user to use the form on this page instead
+        showMessage('This link has already been used or was opened in the wrong browser. Enter your email below to get a new link.', 'error');
         return;
       }
 
-      const { error } = await client.auth.setSession({
-        access_token: accessToken,
-        refresh_token: refreshToken,
-      });
-
-      if (error) {
-        showExpired();
-        showMessage('Error: ' + error.message, 'error');
-      }
-      // Session is set — form is ready
+      // Default: show email form (direct navigation or app deep link)
     }
 
-    async function handleSubmit() {
+    function showPasswordForm() {
+      document.getElementById('email-section').style.display = 'none';
+      document.getElementById('password-section').style.display = 'block';
+      document.getElementById('page-title').textContent = 'New Password';
+      document.getElementById('page-subtitle').textContent = 'Choose a strong password for your account.';
+    }
+
+    async function handleSendReset() {
+      const email = document.getElementById('email').value.trim();
+      if (!email) return;
+      setLoading('email-btn', true, 'Send Reset Link');
+
+      const { error } = await client.auth.resetPasswordForEmail(email, {
+        redirectTo: 'https://neuralsand-arch.github.io/greypile-catalog/reset-password/',
+      });
+
+      setLoading('email-btn', false, 'Send Reset Link');
+
+      if (error) {
+        showMessage('Error: ' + error.message, 'error');
+        return;
+      }
+
+      document.getElementById('email-section').style.display = 'none';
+      document.getElementById('page-title').textContent = 'Check Your Email';
+      document.getElementById('page-subtitle').textContent =
+        'If an account with that address exists, we\'ve sent a reset link. Check your inbox and tap the link.';
+      showMessage('The link will bring you back to this page to set your new password.', 'success');
+    }
+
+    async function handleSetPassword() {
       const password = document.getElementById('password').value;
       const confirm = document.getElementById('confirm').value;
 
@@ -176,16 +167,16 @@
         return;
       }
 
-      setLoading(true);
+      setLoading('password-btn', true, 'Set Password');
       const { error } = await client.auth.updateUser({ password });
-      setLoading(false);
+      setLoading('password-btn', false, 'Set Password');
 
       if (error) {
         showMessage('Error: ' + error.message, 'error');
         return;
       }
 
-      document.getElementById('form-section').style.display = 'none';
+      document.getElementById('password-section').style.display = 'none';
       document.getElementById('page-title').textContent = 'Password Updated';
       document.getElementById('page-subtitle').textContent =
         'Your password has been changed. You can now sign in with your new password.';
