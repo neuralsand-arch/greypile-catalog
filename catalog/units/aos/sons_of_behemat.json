@@ -1,3 +1,100 @@
 {
-  "units": []
+  "units": [
+    {
+      "catalog_ref": "aos_sons_of_behemat_warstomper_mega_gargant",
+      "canonical_name": "Warstomper Mega-Gargant",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 450,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_beast_smasher_mega_gargant",
+      "canonical_name": "Beast-smasher Mega-Gargant",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 470,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_gatebreaker_mega_gargant",
+      "canonical_name": "Gatebreaker Mega-Gargant",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 490,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_king_brodd",
+      "canonical_name": "King Brodd",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 520,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_kraken_eater_mega_gargant",
+      "canonical_name": "Kraken-eater Mega-Gargant",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 430,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_mancrusher_gargant",
+      "canonical_name": "Mancrusher Gargant",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_mancrusher_mob",
+      "canonical_name": "Mancrusher Mob",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 350,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_kraken_eater_mega_gargant_scourge_of_ghyran",
+      "canonical_name": "Kraken-eater Mega-Gargant (Scourge of Ghyran)",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 430,
+      "tags": []
+    }
+  ]
 }

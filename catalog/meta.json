@@ -1,12 +1,18 @@
 {
-  "version": "2026.05.20",
-  "generated_at": "2026-05-20T12:49:50.541344Z",
-  "total_units": 2167,
+  "version": "2026.05.20-2",
+  "generated_at": "2026-05-20T13:01:54.124Z",
+  "total_units": 2335,
   "game_systems": [
     "wh40k",
     "aos"
   ],
   "changelog": [
+    {
+      "version": "2026.05.20-2",
+      "changes": [
+        "AoS faction fix"
+      ]
+    },
     {
       "version": "2026.05.20",
       "changes": [
