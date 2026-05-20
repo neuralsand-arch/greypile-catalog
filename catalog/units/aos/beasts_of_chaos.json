@@ -7,7 +7,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 140,
       "tags": []
@@ -19,7 +19,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 150,
       "tags": []
@@ -31,7 +31,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 170,
       "tags": []
@@ -43,7 +43,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 220,
       "tags": []
@@ -55,7 +55,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 70,
       "tags": []
@@ -67,7 +67,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 220,
       "tags": []
@@ -79,7 +79,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 170,
       "tags": []
@@ -91,7 +91,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 130,
       "tags": []
@@ -103,7 +103,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 170,
       "tags": []
@@ -115,7 +115,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 170,
       "tags": []
@@ -127,7 +127,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 140,
       "tags": []
@@ -139,7 +139,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 85,
       "tags": []
@@ -151,7 +151,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 150,
       "tags": []
@@ -163,7 +163,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 200,
       "tags": []
@@ -175,7 +175,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 180,
       "tags": []
@@ -187,7 +187,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 70,
       "tags": []
@@ -199,7 +199,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 90,
       "tags": []
@@ -211,7 +211,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 100,
       "tags": []
@@ -223,7 +223,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 190,
       "tags": []
@@ -235,7 +235,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 110,
       "tags": []
@@ -247,7 +247,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 90,
       "tags": []
@@ -259,7 +259,7 @@
       "game_system": "aos",
       "unit_type": "other",
       "edition_introduced": null,
-      "status": "current",
+      "status": "legends",
       "renamed_to": null,
       "points_cost": 100,
       "tags": []
