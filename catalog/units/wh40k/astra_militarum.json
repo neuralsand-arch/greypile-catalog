@@ -1523,6 +1523,18 @@
       "renamed_to": null,
       "points_cost": 85,
       "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_astra_militarum_cadian_recon_squad",
+      "canonical_name": "Cadian Recon Squad",
+      "faction_id": "astra_militarum",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
     }
   ]
 }

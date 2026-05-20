@@ -1,12 +1,18 @@
 {
-  "version": "2026.05.20-2",
-  "generated_at": "2026-05-20T13:01:54.124Z",
-  "total_units": 2335,
+  "version": "2026.05.20-3",
+  "generated_at": "2026-05-20T13:07:35.200Z",
+  "total_units": 2336,
   "game_systems": [
     "wh40k",
     "aos"
   ],
   "changelog": [
+    {
+      "version": "2026.05.20-3",
+      "changes": [
+        "update 40k catalog"
+      ]
+    },
     {
       "version": "2026.05.20-2",
       "changes": [
