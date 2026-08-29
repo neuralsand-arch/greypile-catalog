@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account & Data Deletion — GreyPile</title>
+  <style>
+    :root {
+      --bg: #0D0D0D;
+      --bg-card: #1A1A1A;
+      --border: #2A2A2A;
+      --text: #E5E5E5;
+      --text-secondary: #A0A0A0;
+      --text-label: #707070;
+      --accent: #C8332D;
+      --accent-yellow: #D4B86A;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .tagline {
+      font-size: 12px;
+      color: var(--text-label);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin: 4px 0 0;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      margin: 32px 0 8px;
+    }
+
+    h2 {
+      font-size: 18px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent-yellow);
+      margin: 32px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 15px;
+      letter-spacing: 0.5px;
+      color: var(--text);
+      margin: 20px 0 8px;
+    }
+
+    p,
+    li {
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul,
+    ol {
+      padding-left: 24px;
+      margin: 0 0 16px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent-yellow);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent-yellow);
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--text-label);
+      letter-spacing: 0.5px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 8px 12px;
+      margin: 8px 0 16px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-label);
+      letter-spacing: 0.5px;
+    }
+
+    footer a {
+      color: var(--text-label);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1 class="brand">GREYPILE</h1>
+      <p class="tagline">THE PILE OF SHAME</p>
+    </header>
+
+    <h1>Account &amp; Data Deletion</h1>
+    <p class="meta"><strong>Last updated:</strong> August 27, 2026</p>
+
+    <div class="badge">
+      GreyPile lets you delete your account and all associated data directly inside the app. No email, form or
+      waiting on support required.
+    </div>
+
+    <h2>1. Delete your account in the app</h2>
+    <p>
+      This is the fastest and complete way to remove your account and everything linked to it.
+    </p>
+    <ol>
+      <li>Open <strong>GreyPile</strong> and make sure you are signed in.</li>
+      <li>Go to <strong>Settings</strong>.</li>
+      <li>Tap <strong>Delete Account</strong> and confirm.</li>
+    </ol>
+    <p>
+      Your account is <strong>marked for deletion immediately</strong> and becomes inaccessible. All associated data is
+      then <strong>permanently erased within 30 days</strong>.
+    </p>
+
+    <div class="card">
+      <h3>Changed your mind?</h3>
+      <p>
+        During the 30-day window you can cancel the deletion: simply sign back in with the same account and choose to
+        keep it. After the window closes, the erasure is permanent and cannot be undone.
+      </p>
+    </div>
+
+    <h2>2. What gets deleted</h2>
+    <p>Deleting your account permanently removes the personal data we hold for you, including:</p>
+    <ul>
+      <li>Your account record and email address, and the user identifier from our authentication provider (Supabase).</li>
+      <li>All content you created: armies, units, painting progress and states, notes, notification preferences and
+        sort order.</li>
+      <li>Timestamps associated with your content (created, updated, completed).</li>
+    </ul>
+    <p>
+      Your purchase history for <strong>GreyPile Pro</strong> is held by the app stores (Apple / Google) and our payment
+      processor (RevenueCat) and is retained where required for tax, accounting and fraud-prevention purposes. A lifetime
+      purchase remains tied to your store account and can be restored on a future install; it is not personal profile
+      data and is not part of the in-app content erased above.
+    </p>
+
+    <h2>3. If you can't access the app</h2>
+    <p>
+      If you are unable to sign in to delete your account yourself, email us from the address associated with your
+      account and we will process the deletion for you:
+    </p>
+    <div class="card">
+      <p style="margin:0">
+        <strong>Email:</strong> <a href="mailto:neuralsand@gmail.com?subject=GreyPile%20account%20deletion%20request">neuralsand@gmail.com</a><br>
+        <span class="meta">Subject: “GreyPile account deletion request”. We aim to complete manual requests within 30 days.</span>
+      </p>
+    </div>
+
+    <h2>4. Using GreyPile without an account</h2>
+    <p>
+      GreyPile can be used in <strong>guest mode</strong> with no account at all. In guest mode your data lives only on
+      your device and is never sent to our servers — so there is nothing on our side to delete. To remove that local
+      data, simply uninstall the app (or use <strong>Settings → Export Data</strong> first if you want to keep a copy).
+    </p>
+
+    <h2>5. Data retention summary</h2>
+    <ul>
+      <li><strong>Account &amp; content:</strong> erased permanently within <strong>30 days</strong> of the deletion
+        request.</li>
+      <li><strong>Purchase records:</strong> retained by the app stores / RevenueCat as required by law.</li>
+      <li><strong>Crash diagnostics:</strong> anonymous crash data (Sentry) is retained on a rolling short-term basis and
+        is not linked to a deleted account.</li>
+    </ul>
+
+    <p>
+      For full details on what we collect and why, see our
+      <a href="../privacy/">Privacy Policy</a>.
+    </p>
+
+    <footer>
+      GreyPile is an independent fan project operated by Andrea Caserini and is not affiliated with, endorsed by, or
+      associated with Games Workshop Limited. &nbsp;·&nbsp;
+      <a href="../privacy/">Privacy</a> &nbsp;·&nbsp;
+      <a href="../tos/">Terms</a> &nbsp;·&nbsp;
+      <a href="mailto:neuralsand@gmail.com">Contact</a>
+    </footer>
+  </div>
+</body>
+
+</html>
