@@ -164,7 +164,7 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <p class="meta"><strong>Last updated:</strong> November 27, 2026</p>
+    <p class="meta"><strong>Last updated:</strong> November 30, 2026</p>
 
     <div class="badge">
       GreyPile is an independent fan project. We collect only the data needed to operate the app and we never sell it to
@@ -219,11 +219,15 @@
 
     <h3>2.5 Diagnostic and crash data</h3>
     <ul>
-      <li>When the app encounters an error, we automatically collect crash logs, performance data, device
-        information and IP address to help us find and fix bugs.</li>
-      <li>For a sample of app sessions — and for every session where an error occurs — we also record a
-        <strong>session replay</strong>: a visual recording of the app screens shown to you during that session, used
-        to reproduce and diagnose issues. Session replays do not use your device's camera or microphone and do not
+      <li>When the app encounters an error, it sends a crash report to Sentry: the error and where it happened in the
+        app's code, the app version, the device model and operating system version. If you are signed in, the report
+        also carries your account's random identifier (the same one used in our database) — never your email address
+        or name. Guests send no identifier.</li>
+      <li>The app does not send your IP address. Like any internet connection, Sentry's servers see it when they
+        receive a report, and our Sentry project is set not to store it.</li>
+      <li>For some of the sessions in which an error occurs, we also record a <strong>session replay</strong>: a
+        visual recording of the app's screens during that session, with all text and images masked, used to reproduce
+        and diagnose issues. Session replays do not use your device's camera or microphone and do not
         capture activity outside the app.</li>
     </ul>
 
@@ -274,9 +278,9 @@
       <li><strong>Apple App Store / Google Play</strong> — handle the actual payment when you upgrade to Pro.</li>
       <li><strong>Apple / Google</strong> — if you choose social sign-in, your chosen provider authenticates you and
         shares an identity token with us.</li>
-      <li><strong>Sentry</strong> (crash reporting and diagnostics) — receives crash logs, performance data, device
-        information, IP address, and, for a sample of sessions, an on-screen session replay, to help us diagnose bugs
-        (see 2.5). <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry privacy policy</a>.</li>
+      <li><strong>Sentry</strong> (crash reporting and diagnostics) — receives crash reports, device information, your account
+        identifier if you are signed in, and, for some sessions with an error, a masked session replay, to help us
+        diagnose bugs (see 2.5). <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry privacy policy</a>.</li>
     </ul>
     <p>None of these providers receive your data for advertising or analytics outside their role described above.</p>
 
