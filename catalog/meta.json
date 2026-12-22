@@ -1,12 +1,18 @@
 {
-  "version": "2026.12.22",
-  "generated_at": "2026-12-22T09:38:34.595Z",
+  "version": "2026.12.22.2",
+  "generated_at": "2026-12-22T09:48:27.839Z",
   "total_units": 2534,
   "game_systems": [
     "wh40k",
     "aos"
   ],
   "changelog": [
+    {
+      "version": "2026.12.22.2",
+      "changes": [
+        "17 points updated."
+      ]
+    },
     {
       "version": "2026.12.22",
       "changes": [
