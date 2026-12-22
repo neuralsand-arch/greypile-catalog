@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 145,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 135,
+      "points_cost": 125,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 85,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 280,
+      "points_cost": 250,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 115,
+      "points_cost": 125,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 145,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 95,
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -213,7 +213,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -225,7 +225,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 155,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -285,7 +285,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -309,7 +309,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 105,
       "tags": []
     },
     {
@@ -333,7 +333,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -345,7 +345,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 190,
+      "points_cost": 155,
       "tags": []
     },
     {
@@ -357,7 +357,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 95,
       "tags": []
     },
     {
@@ -369,7 +369,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 55,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -381,7 +381,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 60,
+      "points_cost": 50,
       "tags": []
     },
     {
@@ -393,7 +393,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -405,7 +405,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -417,7 +417,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -429,7 +429,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 115,
+      "points_cost": 95,
       "tags": []
     },
     {
@@ -441,7 +441,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 65,
+      "points_cost": 50,
       "tags": []
     },
     {
@@ -453,7 +453,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -465,7 +465,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -477,7 +477,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -489,7 +489,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -501,7 +501,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -513,7 +513,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 260,
+      "points_cost": 230,
       "tags": []
     },
     {
@@ -525,7 +525,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 85,
+      "points_cost": 75,
       "tags": []
     },
     {
@@ -549,7 +549,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 105,
       "tags": []
     },
     {
@@ -585,7 +585,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 105,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -597,7 +597,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 115,
       "tags": []
     },
     {
@@ -621,7 +621,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -633,7 +633,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 435,
+      "points_cost": 385,
       "tags": []
     },
     {
@@ -645,7 +645,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 130,
+      "points_cost": 125,
       "tags": []
     },
     {
@@ -657,7 +657,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -669,7 +669,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 85,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -849,7 +849,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 105,
+      "points_cost": 125,
       "tags": []
     },
     {
@@ -957,7 +957,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 85,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -981,7 +981,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -1017,7 +1017,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 65,
       "tags": []
     },
     {
@@ -1041,7 +1041,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -1077,7 +1077,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 420,
+      "points_cost": 380,
       "tags": []
     },
     {
@@ -1101,7 +1101,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -1113,7 +1113,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -1150,6 +1150,102 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 160,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_warlock",
+      "canonical_name": "Warlock",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 40,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_vypers",
+      "canonical_name": "Vypers",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "vehicle",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 75,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_war_walkers",
+      "canonical_name": "War Walkers",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "walker",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_starfangs",
+      "canonical_name": "Starfangs",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "vehicle",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 70,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_dragon_knights",
+      "canonical_name": "Dragon Knights",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 85,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_leystalker",
+      "canonical_name": "Leystalker",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 75,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_stonesinger",
+      "canonical_name": "Stonesinger",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 55,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_craftworlds_clanblade",
+      "canonical_name": "Clanblade",
+      "faction_id": "craftworlds",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 70,
       "tags": []
     }
   ]

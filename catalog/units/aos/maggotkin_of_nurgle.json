@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 170,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 250,
+      "points_cost": 230,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 260,
+      "points_cost": 250,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -177,19 +177,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
-      "tags": []
-    },
-    {
-      "catalog_ref": "aos_maggotkin_of_nurgle_pusgoyle_blightlords",
-      "canonical_name": "Pusgoyle Blightlords",
-      "faction_id": "maggotkin_of_nurgle",
-      "game_system": "aos",
-      "unit_type": "other",
-      "edition_introduced": null,
-      "status": "current",
-      "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -297,7 +285,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -309,7 +297,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 220,
+      "points_cost": 190,
       "tags": []
     },
     {
@@ -333,7 +321,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 290,
+      "points_cost": 270,
       "tags": []
     },
     {
@@ -345,7 +333,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 130,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -357,7 +345,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -381,7 +369,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 210,
       "tags": []
     },
     {
@@ -393,7 +381,91 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
+      "points_cost": 140,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_maggotkin_of_nurgle_plaguebearers",
+      "canonical_name": "Plaguebearers",
+      "faction_id": "maggotkin_of_nurgle",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
       "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_maggotkin_of_nurgle_great_unclean_one",
+      "canonical_name": "Great Unclean One",
+      "faction_id": "maggotkin_of_nurgle",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 360,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_maggotkin_of_nurgle_rotigus",
+      "canonical_name": "Rotigus",
+      "faction_id": "maggotkin_of_nurgle",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 420,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_maggotkin_of_nurgle_nurglings",
+      "canonical_name": "Nurglings",
+      "faction_id": "maggotkin_of_nurgle",
+      "game_system": "aos",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_maggotkin_of_nurgle_plague_drones",
+      "canonical_name": "Plague Drones",
+      "faction_id": "maggotkin_of_nurgle",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_maggotkin_of_nurgle_sloven_knights_scourge_of_aqshy",
+      "canonical_name": "Sloven Knights (Scourge of Aqshy)",
+      "faction_id": "maggotkin_of_nurgle",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 170,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_maggotkin_of_nurgle_putrid_blightkings_scourge_of_aqshy",
+      "canonical_name": "Putrid Blightkings (Scourge of Aqshy)",
+      "faction_id": "maggotkin_of_nurgle",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 150,
       "tags": []
     }
   ]

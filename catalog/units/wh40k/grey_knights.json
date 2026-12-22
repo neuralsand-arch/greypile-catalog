@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 75,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 65,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 75,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 105,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 225,
+      "points_cost": 210,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 270,
+      "points_cost": 260,
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 85,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 75,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 135,
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 210,
+      "points_cost": 195,
       "tags": []
     },
     {
@@ -285,7 +285,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 185,
       "tags": []
     },
     {
@@ -309,7 +309,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 145,
       "tags": []
     },
     {
@@ -321,7 +321,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 50,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -333,7 +333,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 125,
       "tags": []
     },
     {

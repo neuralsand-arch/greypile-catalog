@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 75,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 95,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 115,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 95,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 65,
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 95,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 105,
       "tags": []
     },
     {
@@ -213,7 +213,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 170,
+      "points_cost": 190,
       "tags": []
     },
     {
@@ -297,7 +297,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 145,
       "tags": []
     },
     {
@@ -333,7 +333,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 205,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -393,7 +393,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 60,
+      "points_cost": 65,
       "tags": []
     },
     {
@@ -405,7 +405,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -453,7 +453,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -465,7 +465,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 115,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -477,7 +477,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 135,
+      "points_cost": 155,
       "tags": []
     },
     {
@@ -489,7 +489,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -525,7 +525,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 115,
       "tags": []
     },
     {
@@ -537,7 +537,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 115,
       "tags": []
     },
     {
@@ -554,14 +554,14 @@
     },
     {
       "catalog_ref": "wh40k_space_marines_eradicator_squad",
-      "canonical_name": "Eradicator Squad",
+      "canonical_name": "Eradicator Squad with Melta Rifles",
       "faction_id": "space_marines",
       "game_system": "wh40k",
       "unit_type": "infantry",
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -585,7 +585,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -633,7 +633,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 190,
+      "points_cost": 175,
       "tags": []
     },
     {
@@ -681,7 +681,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 165,
       "tags": []
     },
     {
@@ -693,7 +693,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 165,
       "tags": []
     },
     {
@@ -717,7 +717,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 220,
+      "points_cost": 245,
       "tags": []
     },
     {
@@ -741,7 +741,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 270,
+      "points_cost": 260,
       "tags": []
     },
     {
@@ -753,7 +753,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 200,
       "tags": []
     },
     {
@@ -765,7 +765,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 230,
+      "points_cost": 270,
       "tags": []
     },
     {
@@ -801,7 +801,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -813,7 +813,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -873,7 +873,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -885,7 +885,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 55,
+      "points_cost": 50,
       "tags": []
     },
     {
@@ -909,7 +909,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 55,
+      "points_cost": 40,
       "tags": []
     },
     {
@@ -921,7 +921,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 65,
+      "points_cost": 75,
       "tags": []
     },
     {
@@ -933,7 +933,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -945,7 +945,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -993,7 +993,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -1065,7 +1065,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 50,
+      "points_cost": 45,
       "tags": []
     },
     {
@@ -1077,7 +1077,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -1089,7 +1089,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 50,
+      "points_cost": 40,
       "tags": []
     },
     {
@@ -1113,7 +1113,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 95,
       "tags": []
     },
     {
@@ -1137,7 +1137,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 50,
       "tags": []
     },
     {
@@ -1149,7 +1149,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -1161,7 +1161,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 525,
+      "points_cost": 550,
       "tags": []
     },
     {
@@ -1173,7 +1173,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 840,
+      "points_cost": 850,
       "tags": []
     },
     {
@@ -1461,7 +1461,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 105,
+      "points_cost": 135,
       "tags": []
     },
     {
@@ -1510,6 +1510,54 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 160,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_space_marines_firestrike_servo_turrets",
+      "canonical_name": "Firestrike Servo-turrets",
+      "faction_id": "space_marines",
+      "game_system": "wh40k",
+      "unit_type": "vehicle",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_space_marines_eradicator_squad_with_heavy_bolters",
+      "canonical_name": "Eradicator Squad with Heavy Bolters",
+      "faction_id": "space_marines",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_space_marines_kaius_konorius",
+      "canonical_name": "Kaius Konorius",
+      "faction_id": "space_marines",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_space_marines_damned_legionnaires",
+      "canonical_name": "Damned Legionnaires",
+      "faction_id": "space_marines",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 165,
       "tags": []
     }
   ]

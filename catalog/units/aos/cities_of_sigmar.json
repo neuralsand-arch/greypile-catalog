@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 240,
+      "points_cost": 230,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 240,
+      "points_cost": 260,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 260,
+      "points_cost": 280,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 240,
+      "points_cost": 220,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 210,
+      "points_cost": 230,
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 260,
+      "points_cost": 320,
       "tags": []
     },
     {
@@ -309,7 +309,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -333,7 +333,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -345,7 +345,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -381,7 +381,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 190,
+      "points_cost": 200,
       "tags": []
     },
     {
@@ -441,7 +441,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -453,7 +453,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -465,7 +465,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -477,7 +477,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -501,7 +501,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 210,
+      "points_cost": 230,
       "tags": []
     },
     {
@@ -513,7 +513,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -537,7 +537,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -549,7 +549,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -573,7 +573,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -585,7 +585,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -634,6 +634,198 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 260,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_sorceress",
+      "canonical_name": "Sorceress",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_erasmus_zonn_the_enlightened_one",
+      "canonical_name": "Erasmus Zonn, the Enlightened One",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 150,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_galen_and_doralia_ven_denst",
+      "canonical_name": "Galen and Doralia ven Denst",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_aqshian_pyrocaster",
+      "canonical_name": "Aqshian Pyrocaster",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_conqueror_cogfort",
+      "canonical_name": "Conqueror Cogfort",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 400,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_amethyst_knellmage",
+      "canonical_name": "Amethyst Knellmage",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_cannonade_cogfort",
+      "canonical_name": "Cannonade Cogfort",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 530,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_gate_gargants",
+      "canonical_name": "Gate Gargants",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 320,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_jorvan_kreel_heir_of_the_kraken",
+      "canonical_name": "Jorvan Kreel, Heir of the Kraken",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_mallus_forgepriest",
+      "canonical_name": "Mallus Forgepriest",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_freeguild_gallants",
+      "canonical_name": "Freeguild Gallants",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 110,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_freeguild_grenadiers",
+      "canonical_name": "Freeguild Grenadiers",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_immolator_cogfort",
+      "canonical_name": "Immolator Cogfort",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 510,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_linebreaker_cogfort",
+      "canonical_name": "Linebreaker Cogfort",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 430,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_pontifex_zenestra_matriarch_of_the_great_wheel_scourge_of_aqshy",
+      "canonical_name": "Pontifex Zenestra, Matriarch of the Great Wheel (Scourge of Aqshy)",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 160,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_cities_of_sigmar_alchemite_warforger_scourge_of_aqshy",
+      "canonical_name": "Alchemite Warforger (Scourge of Aqshy)",
+      "faction_id": "cities_of_sigmar",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 90,
       "tags": []
     }
   ]

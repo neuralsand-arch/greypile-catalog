@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 130,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 320,
+      "points_cost": 300,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 170,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 840,
+      "points_cost": 750,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 220,
+      "points_cost": 200,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 210,
+      "points_cost": 190,
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 190,
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 190,
       "tags": []
     },
     {
@@ -382,6 +382,30 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_nighthaunt_black_coach_scourge_of_aqshy",
+      "canonical_name": "Black Coach (Scourge of Aqshy)",
+      "faction_id": "nighthaunt",
+      "game_system": "aos",
+      "unit_type": "vehicle",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 290,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_nighthaunt_spirit_hosts_scourge_of_aqshy",
+      "canonical_name": "Spirit Hosts (Scourge of Aqshy)",
+      "faction_id": "nighthaunt",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
       "tags": []
     }
   ]

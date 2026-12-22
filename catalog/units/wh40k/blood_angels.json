@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 85,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 145,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 125,
+      "points_cost": 135,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -213,7 +213,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 130,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -297,7 +297,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 85,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -309,7 +309,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 165,
       "tags": []
     },
     {
@@ -322,6 +322,18 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 140,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_blood_angels_blood_angels_chaplain_with_jump_pack",
+      "canonical_name": "Blood Angels Chaplain with Jump Pack",
+      "faction_id": "blood_angels",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 75,
       "tags": []
     }
   ]

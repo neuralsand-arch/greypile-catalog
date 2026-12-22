@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 260,
+      "points_cost": 270,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 300,
+      "points_cost": 290,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 450,
+      "points_cost": 440,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -262,6 +262,30 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 20,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_kharadron_overlords_null_khemist_scourge_of_aqshy",
+      "canonical_name": "Null-Khemist (Scourge of Aqshy)",
+      "faction_id": "kharadron_overlords",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 160,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_kharadron_overlords_endrinriggers_scourge_of_aqshy",
+      "canonical_name": "Endrinriggers (Scourge of Aqshy)",
+      "faction_id": "kharadron_overlords",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
       "tags": []
     }
   ]

@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 290,
+      "points_cost": 270,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 170,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -226,6 +226,30 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_helsmiths_of_hashut_daemonsmith_on_infernal_taurus_scourge_of_aqshy",
+      "canonical_name": "Daemonsmith on Infernal Taurus (Scourge of Aqshy)",
+      "faction_id": "helsmiths_of_hashut",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 350,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_helsmiths_of_hashut_anointed_sentinels_scourge_of_aqshy",
+      "canonical_name": "Anointed Sentinels (Scourge of Aqshy)",
+      "faction_id": "helsmiths_of_hashut",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 170,
       "tags": []
     }
   ]

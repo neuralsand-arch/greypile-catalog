@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 270,
+      "points_cost": 260,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 250,
+      "points_cost": 240,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 390,
+      "points_cost": 370,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 360,
+      "points_cost": 340,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 440,
+      "points_cost": 420,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 230,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 500,
+      "points_cost": 480,
       "tags": []
     },
     {
@@ -345,7 +345,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -357,7 +357,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 480,
+      "points_cost": 460,
       "tags": []
     },
     {
@@ -369,7 +369,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 190,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -441,7 +441,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -489,19 +489,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 210,
-      "tags": []
-    },
-    {
-      "catalog_ref": "aos_stormcast_eternals_dracothian_guard_concussors",
-      "canonical_name": "Dracothian Guard Concussors",
-      "faction_id": "stormcast_eternals",
-      "game_system": "aos",
-      "unit_type": "mounted",
-      "edition_introduced": null,
-      "status": "current",
-      "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 200,
       "tags": []
     },
     {
@@ -565,18 +553,6 @@
       "tags": []
     },
     {
-      "catalog_ref": "aos_stormcast_eternals_dracothian_guard_desolators",
-      "canonical_name": "Dracothian Guard Desolators",
-      "faction_id": "stormcast_eternals",
-      "game_system": "aos",
-      "unit_type": "mounted",
-      "edition_introduced": null,
-      "status": "current",
-      "renamed_to": null,
-      "points_cost": 100,
-      "tags": []
-    },
-    {
       "catalog_ref": "aos_stormcast_eternals_dracothian_guard_fulminators",
       "canonical_name": "Dracothian Guard Fulminators",
       "faction_id": "stormcast_eternals",
@@ -585,19 +561,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
-      "tags": []
-    },
-    {
-      "catalog_ref": "aos_stormcast_eternals_dracothian_guard_fulminators",
-      "canonical_name": "Dracothian Guard Fulminators",
-      "faction_id": "stormcast_eternals",
-      "game_system": "aos",
-      "unit_type": "mounted",
-      "edition_introduced": null,
-      "status": "current",
-      "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 190,
       "tags": []
     },
     {
@@ -609,19 +573,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
-      "tags": []
-    },
-    {
-      "catalog_ref": "aos_stormcast_eternals_dracothian_guard_tempestors",
-      "canonical_name": "Dracothian Guard Tempestors",
-      "faction_id": "stormcast_eternals",
-      "game_system": "aos",
-      "unit_type": "mounted",
-      "edition_introduced": null,
-      "status": "current",
-      "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -705,7 +657,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -741,19 +693,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 310,
-      "tags": []
-    },
-    {
-      "catalog_ref": "aos_stormcast_eternals_stormdrake_guard",
-      "canonical_name": "Stormdrake Guard",
-      "faction_id": "stormcast_eternals",
-      "game_system": "aos",
-      "unit_type": "monster",
-      "edition_introduced": null,
-      "status": "current",
-      "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 280,
       "tags": []
     },
     {
@@ -765,7 +705,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 250,
+      "points_cost": 240,
       "tags": []
     },
     {
@@ -777,7 +717,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -789,7 +729,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -825,7 +765,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 250,
+      "points_cost": 260,
       "tags": []
     },
     {
@@ -921,7 +861,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -933,7 +873,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -957,7 +897,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -969,7 +909,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 210,
+      "points_cost": 200,
       "tags": []
     },
     {
@@ -1018,6 +958,114 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 320,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_castigators",
+      "canonical_name": "Castigators",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 110,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_protectors",
+      "canonical_name": "Protectors",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 220,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_vindictors",
+      "canonical_name": "Vindictors",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 90,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_praetors",
+      "canonical_name": "Praetors",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_vigilors",
+      "canonical_name": "Vigilors",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_prosecutors",
+      "canonical_name": "Prosecutors",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_hamilcar_bear_eater",
+      "canonical_name": "Hamilcar Bear-Eater",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 230,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_iridan_the_witness_scourge_of_aqshy",
+      "canonical_name": "Iridan the Witness (Scourge of Aqshy)",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 320,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_stormcast_eternals_stormstrike_palladors_scourge_of_aqshy",
+      "canonical_name": "Stormstrike Palladors (Scourge of Aqshy)",
+      "faction_id": "stormcast_eternals",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 200,
       "tags": []
     }
   ]

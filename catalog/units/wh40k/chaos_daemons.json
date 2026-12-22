@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 65,
+      "points_cost": 55,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 165,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 375,
+      "points_cost": 390,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 175,
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 60,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 115,
+      "points_cost": 105,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 55,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 95,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -297,7 +297,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 135,
       "tags": []
     },
     {
@@ -478,6 +478,366 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 180,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_karanak",
+      "canonical_name": "Karanak",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 70,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_skarbrand",
+      "canonical_name": "Skarbrand",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 330,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_skulltaker",
+      "canonical_name": "Skulltaker",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 85,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_flesh_hounds",
+      "canonical_name": "Flesh Hounds",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_bloodletters",
+      "canonical_name": "Bloodletters",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_bloodcrushers",
+      "canonical_name": "Bloodcrushers",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 95,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_skull_cannon",
+      "canonical_name": "Skull Cannon",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_kairos_fateweaver",
+      "canonical_name": "Kairos Fateweaver",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 285,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_the_changeling",
+      "canonical_name": "The Changeling",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 95,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_the_blue_scribes",
+      "canonical_name": "The Blue Scribes",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 75,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_lord_of_change",
+      "canonical_name": "Lord of Change",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 310,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_flamers",
+      "canonical_name": "Flamers",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 65,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_screamers",
+      "canonical_name": "Screamers",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_great_unclean_one",
+      "canonical_name": "Great Unclean One",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 255,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_plaguebearers",
+      "canonical_name": "Plaguebearers",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 105,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_nurglings",
+      "canonical_name": "Nurglings",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 40,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_beasts_of_nurgle",
+      "canonical_name": "Beasts of Nurgle",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_plague_drones",
+      "canonical_name": "Plague Drones",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_keeper_of_secrets",
+      "canonical_name": "Keeper of Secrets",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 265,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_daemonettes",
+      "canonical_name": "Daemonettes",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 90,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_fiends",
+      "canonical_name": "Fiends",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 90,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_hellflayers",
+      "canonical_name": "Hellflayers",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_seekers",
+      "canonical_name": "Seekers",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 85,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_rotigus",
+      "canonical_name": "Rotigus",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 270,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_horticulous_slimux",
+      "canonical_name": "Horticulous Slimux",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_contorted_epitome",
+      "canonical_name": "Contorted Epitome",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_shalaxi_helbane",
+      "canonical_name": "Shalaxi Helbane",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 315,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_bloodthirster",
+      "canonical_name": "Bloodthirster",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 310,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_blue_horrors",
+      "canonical_name": "Blue Horrors",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 115,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_chaos_daemons_pink_horrors",
+      "canonical_name": "Pink Horrors",
+      "faction_id": "chaos_daemons",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 150,
       "tags": []
     }
   ]

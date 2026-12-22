@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 240,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 100,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 190,
+      "points_cost": 230,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 220,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 190,
+      "points_cost": 200,
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -225,7 +225,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 130,
+      "points_cost": 110,
       "tags": []
     },
     {
@@ -237,7 +237,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -346,6 +346,102 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 150,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_daemonettes",
+      "canonical_name": "Daemonettes",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 90,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_keeper_of_secrets",
+      "canonical_name": "Keeper of Secrets",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 400,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_shalaxi_helbane",
+      "canonical_name": "Shalaxi Helbane",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 410,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_fiends",
+      "canonical_name": "Fiends",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_seekers",
+      "canonical_name": "Seekers",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_blissbarb_seekers_scourge_of_aqshy",
+      "canonical_name": "Blissbarb Seekers (Scourge of Aqshy)",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 150,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_infernal_enrapturess_herald_of_slaanesh_scourge_of_aqshy",
+      "canonical_name": "Infernal Enrapturess, Herald of Slaanesh (Scourge of Aqshy)",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 60,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_hedonites_of_slaanesh_lord_of_hysteria",
+      "canonical_name": "Lord of Hysteria",
+      "faction_id": "hedonites_of_slaanesh",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
       "tags": []
     }
   ]

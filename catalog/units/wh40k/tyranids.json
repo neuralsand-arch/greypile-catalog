@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 220,
+      "points_cost": 210,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 80,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 65,
+      "points_cost": 60,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 60,
+      "points_cost": 55,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 65,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 105,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 170,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 85,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 90,
       "tags": []
     },
     {
@@ -225,7 +225,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 145,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -273,7 +273,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 200,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -285,7 +285,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 215,
+      "points_cost": 175,
       "tags": []
     },
     {
@@ -321,7 +321,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 55,
+      "points_cost": 50,
       "tags": []
     },
     {
@@ -381,7 +381,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 75,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -429,7 +429,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 275,
+      "points_cost": 250,
       "tags": []
     },
     {
@@ -441,7 +441,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 260,
+      "points_cost": 250,
       "tags": []
     },
     {
@@ -465,7 +465,223 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
+      "points_cost": 75,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_ripper_swarms",
+      "canonical_name": "Ripper Swarms",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "swarm",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 30,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_lictor",
+      "canonical_name": "Lictor",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 60,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_deathleaper",
+      "canonical_name": "Deathleaper",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_raveners",
+      "canonical_name": "Raveners",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 125,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_gargoyles",
+      "canonical_name": "Gargoyles",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 75,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_mucolid_spores",
+      "canonical_name": "Mucolid Spores",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 30,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_tyrannocyte",
+      "canonical_name": "Tyrannocyte",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "vehicle",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_carnifexes",
+      "canonical_name": "Carnifexes",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 90,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_biovores",
+      "canonical_name": "Biovores",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 60,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_trygon",
+      "canonical_name": "Trygon",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 135,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_mawloc",
+      "canonical_name": "Mawloc",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_winged_hive_tyrant",
+      "canonical_name": "Winged Hive Tyrant",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 185,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_parasite_of_mortrex",
+      "canonical_name": "Parasite of Mortrex",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
       "points_cost": 65,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_von_ryan_s_leapers",
+      "canonical_name": "Von Ryan's Leapers",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 55,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_winged_tyranid_prime",
+      "canonical_name": "Winged Tyranid Prime",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 65,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_neurolictor",
+      "canonical_name": "Neurolictor",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 80,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_hyperadapted_raveners",
+      "canonical_name": "Hyperadapted Raveners",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 165,
+      "tags": []
+    },
+    {
+      "catalog_ref": "wh40k_tyranids_the_red_terror",
+      "canonical_name": "The Red Terror",
+      "faction_id": "tyranids",
+      "game_system": "wh40k",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
       "tags": []
     }
   ]

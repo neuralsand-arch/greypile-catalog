@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 130,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -117,7 +117,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 60,
+      "points_cost": 70,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 90,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -321,7 +321,151 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 170,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_tzaangors",
+      "canonical_name": "Tzaangors",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 170,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_tzaangor_shaman",
+      "canonical_name": "Tzaangor Shaman",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_kairos_fateweaver",
+      "canonical_name": "Kairos Fateweaver",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 380,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_lord_of_change",
+      "canonical_name": "Lord of Change",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 390,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_tzaangor_enlightened",
+      "canonical_name": "Tzaangor Enlightened",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 200,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_pink_horrors",
+      "canonical_name": "Pink Horrors",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 160,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_pyrofane_fusiliers",
+      "canonical_name": "Pyrofane Fusiliers",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_pyrofane_great_cannon",
+      "canonical_name": "Pyrofane Great Cannon",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "vehicle",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_pyrofane_fusil_major_on_ogor_warhulk",
+      "canonical_name": "Pyrofane Fusil-Major on Ogor Warhulk",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 180,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_pyrofane_steelhelms",
+      "canonical_name": "Pyrofane Steelhelms",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 100,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_screamers_of_tzeentch_scourge_of_aqshy",
+      "canonical_name": "Screamers of Tzeentch (Scourge of Aqshy)",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "beast",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 120,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_disciples_of_tzeentch_ogroid_thaumaturge_scourge_of_aqshy",
+      "canonical_name": "Ogroid Thaumaturge (Scourge of Aqshy)",
+      "faction_id": "disciples_of_tzeentch",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
       "tags": []
     }
   ]

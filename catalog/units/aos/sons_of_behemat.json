@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 450,
+      "points_cost": 350,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 470,
+      "points_cost": 340,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 490,
+      "points_cost": 360,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 520,
+      "points_cost": 390,
       "tags": []
     },
     {
@@ -57,7 +57,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 430,
+      "points_cost": 340,
       "tags": []
     },
     {
@@ -94,6 +94,78 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 430,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_kragnos_the_end_of_empires",
+      "canonical_name": "Kragnos, the End of Empires",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 580,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_gatebreaker_mega_gargant_scourge_of_aqshy",
+      "canonical_name": "Gatebreaker Mega-Gargant (Scourge of Aqshy)",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 360,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_mancrusher_gargant_scourge_of_aqshy",
+      "canonical_name": "Mancrusher Gargant (Scourge of Aqshy)",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_rock_hurlers",
+      "canonical_name": "Rock-hurlers",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 360,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_boss_stompers",
+      "canonical_name": "Boss-Stompers",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "monster",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 350,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_sons_of_behemat_ma_maegran_chooser_of_the_mighty",
+      "canonical_name": "Ma Maegran, Chooser of The Mighty",
+      "faction_id": "sons_of_behemat",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 340,
       "tags": []
     }
   ]

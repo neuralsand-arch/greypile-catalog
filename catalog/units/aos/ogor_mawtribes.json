@@ -9,7 +9,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 130,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -21,7 +21,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 110,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -33,7 +33,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 170,
       "tags": []
     },
     {
@@ -45,7 +45,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 140,
+      "points_cost": 150,
       "tags": []
     },
     {
@@ -69,7 +69,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 230,
+      "points_cost": 260,
       "tags": []
     },
     {
@@ -81,7 +81,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 290,
+      "points_cost": 300,
       "tags": []
     },
     {
@@ -93,7 +93,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 220,
+      "points_cost": 260,
       "tags": []
     },
     {
@@ -105,7 +105,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 130,
       "tags": []
     },
     {
@@ -129,7 +129,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -141,7 +141,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 70,
+      "points_cost": 80,
       "tags": []
     },
     {
@@ -153,7 +153,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 160,
       "tags": []
     },
     {
@@ -165,7 +165,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 240,
+      "points_cost": 250,
       "tags": []
     },
     {
@@ -177,7 +177,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 100,
+      "points_cost": 120,
       "tags": []
     },
     {
@@ -189,7 +189,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -201,7 +201,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 120,
+      "points_cost": 140,
       "tags": []
     },
     {
@@ -213,7 +213,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 160,
+      "points_cost": 180,
       "tags": []
     },
     {
@@ -225,7 +225,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 150,
+      "points_cost": 200,
       "tags": []
     },
     {
@@ -249,7 +249,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 260,
+      "points_cost": 280,
       "tags": []
     },
     {
@@ -261,7 +261,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 180,
+      "points_cost": 240,
       "tags": []
     },
     {
@@ -285,7 +285,7 @@
       "edition_introduced": null,
       "status": "current",
       "renamed_to": null,
-      "points_cost": 210,
+      "points_cost": 190,
       "tags": []
     },
     {
@@ -346,6 +346,138 @@
       "status": "current",
       "renamed_to": null,
       "points_cost": 130,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_huskard_on_thundertusk_scourge_of_aqshy",
+      "canonical_name": "Huskard on Thundertusk (Scourge of Aqshy)",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 260,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_frostlord_on_thundertusk_scourge_of_aqshy",
+      "canonical_name": "Frostlord on Thundertusk (Scourge of Aqshy)",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 280,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_redd_the_maw_high_slaughtermaster",
+      "canonical_name": "Redd the Maw, High Slaughtermaster",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 420,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_maulbeast_cavalry",
+      "canonical_name": "Maulbeast Cavalry",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 270,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_morga_the_mighty_overtyrant",
+      "canonical_name": "Morga the Mighty, Overtyrant",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 400,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_hunters_with_sabrefangs",
+      "canonical_name": "Hunters with Sabrefangs",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 180,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_maulbeast_raiders",
+      "canonical_name": "Maulbeast Raiders",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "mounted",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 190,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_tyrant_on_glutthorn",
+      "canonical_name": "Tyrant on Glutthorn",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 390,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_cleavers",
+      "canonical_name": "Cleavers",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 210,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_gutseers",
+      "canonical_name": "Gutseers",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "infantry",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 190,
+      "tags": []
+    },
+    {
+      "catalog_ref": "aos_ogor_mawtribes_grell_firefist",
+      "canonical_name": "Grell Firefist",
+      "faction_id": "ogor_mawtribes",
+      "game_system": "aos",
+      "unit_type": "character",
+      "edition_introduced": null,
+      "status": "current",
+      "renamed_to": null,
+      "points_cost": 140,
       "tags": []
     }
   ]
