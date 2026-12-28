@@ -1,9 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <title>GreyPile</title>
-  <meta http-equiv="refresh" content="0; url=privacy/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GreyPile is a miniature painting tracker for tabletop wargamers. Free on iPhone and Android.">
+  <title>GreyPile — Miniature painting tracker</title>
+  <style>
+    :root {
+      --bg: #0D0D0D;
+      --bg-card: #1A1A1A;
+      --border: #2A2A2A;
+      --text: #E5E5E5;
+      --text-secondary: #A0A0A0;
+      --accent-yellow: #D4B86A;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+
+    h1 { font-size: 40px; font-weight: 900; letter-spacing: 2px; line-height: 1.2; margin: 0 0 12px; }
+
+    .intro { font-size: 18px; margin: 0; }
+
+    .stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
+
+    .stores a {
+      background: var(--text);
+      color: var(--bg);
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+
+    h2 { font-size: 18px; letter-spacing: 1px; color: var(--accent-yellow); margin: 48px 0 12px; }
+
+    ul { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-card); }
+
+    li { padding: 16px 20px; }
+
+    li + li { border-top: 1px solid var(--border); }
+
+    a { color: var(--accent-yellow); }
+
+    a:focus-visible { outline: 2px solid var(--accent-yellow); outline-offset: 3px; }
+
+    li a { font-weight: 700; }
+
+    li span { display: block; color: var(--text-secondary); }
+
+    footer { border-top: 1px solid var(--border); margin-top: 48px; padding-top: 20px; font-size: 14px; color: var(--text-secondary); }
+
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  </style>
 </head>
-<body></body>
+
+<body>
+  <div class="container">
+    <main>
+      <h1>GreyPile</h1>
+      <p class="intro">A miniature painting tracker for tabletop wargamers. Log your armies, follow every unit from the box
+        to the finished paint job, and browse recent tournament lists for the factions you own.</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/app/id6767209752">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.neuralsand.greypile">Google Play</a>
+      </div>
+
+      <h2>Thanks to</h2>
+      <ul>
+        <li><a href="https://www.newrecruit.eu">New Recruit</a><span>Tournament army lists. An army builder and tournament
+            manager for tabletop games.</span></li>
+        <li><a href="https://miniheadquarters.com">MiniHeadQuarters</a><span>Tournament army lists.</span></li>
+        <li><a href="https://wahapedia.ru">Wahapedia</a><span>A reference for the units in our catalog.</span></li>
+      </ul>
+    </main>
+
+    <footer>
+      <nav aria-label="Legal">
+        <a href="privacy/">Privacy policy</a>
+        <a href="tos/">Terms of service</a>
+        <a href="account-deletion/">Delete your account</a>
+      </nav>
+      <p>GreyPile is an independent fan project. Not affiliated with or endorsed by Games Workshop Limited. Warhammer 40,000™ and Age of Sigmar™ are trademarks of Games Workshop Limited.</p>
+    </footer>
+  </div>
+</body>
+
 </html>
