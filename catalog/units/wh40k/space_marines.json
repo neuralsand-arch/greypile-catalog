@@ -518,7 +518,7 @@
     },
     {
       "catalog_ref": "wh40k_space_marines_land_speeder_legends",
-      "canonical_name": "Land Speeder [Legends]",
+      "canonical_name": "Land Speeder",
       "faction_id": "space_marines",
       "game_system": "wh40k",
       "unit_type": "vehicle",
@@ -866,7 +866,7 @@
     },
     {
       "catalog_ref": "wh40k_space_marines_captain_on_bike_legends",
-      "canonical_name": "Captain on Bike [Legends]",
+      "canonical_name": "Captain on Bike",
       "faction_id": "space_marines",
       "game_system": "wh40k",
       "unit_type": "character",
